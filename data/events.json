@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-11-28T16:02:12+01:00",
+  "genere_le": "2026-11-29T16:03:26+01:00",
   "events": [
     {
       "id": "helloasso:night-pulse-dopamine-gorria-biarritz",
@@ -189,7 +189,6 @@
       "image": "https://cdn.helloasso.com/img/photos/evenements/cropped-image-6722d6f55d8e47d5a9c42193c6f29b72.jpeg",
       "ticket_url": "https://www.helloasso.com/associations/sound-makers/evenements/groove-obsession-gorria-biarritz",
       "prices": [
-        5,
         8,
         10
       ],
@@ -203,7 +202,7 @@
         "lat": 43.461686,
         "lng": -1.539144
       },
-      "updated_at": "2026-11-16T21:35:36.0133333+01:00"
+      "updated_at": "2026-11-29T00:55:44.28+01:00"
     }
   ]
 }

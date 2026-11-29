@@ -1,6 +1,6 @@
 {
   "_doc": "Dernière lecture de l'API HelloAsso (écrit par scripts/build.py). Ne pas modifier à la main : utiliser data/overrides.json.",
-  "lu_le": "2026-11-28T16:02:16+01:00",
+  "lu_le": "2026-11-29T16:03:30+01:00",
   "source": "API HelloAsso v5",
   "formulaires": [
     {
@@ -14,10 +14,6 @@
       "description": "🔈 Styles : Techno Hypnotique / Minimale / Hardgroove\n🎧 DJ's Guest :  KAMY • GLENN • CYRIL CDJ • BLOC09 • ALEXI CEDANO\n📍 Lieu : GOЯRIA , 14 rue des Mésanges, Biarritz\n⏰ Horaire : ouverture des portes 23h ",
       "tiers": [
         {
-          "label": "Early",
-          "price": 500
-        },
-        {
           "label": "Normal",
           "price": 800
         },
@@ -26,7 +22,7 @@
           "price": 1000
         }
       ],
-      "updatedAt": "2026-11-16T21:35:36.0133333+01:00"
+      "updatedAt": "2026-11-29T00:55:44.28+01:00"
     },
     {
       "formSlug": "epiknes-2111-gorria-biarritz",
