@@ -1,8 +1,13 @@
 {
   "_doc": "Dernières vidéos longues de la chaîne YouTube (écrit par scripts/build.py).",
-  "lu_le": "2026-11-28T16:02:16+01:00",
+  "lu_le": "2026-11-30T19:22:49+01:00",
   "source": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFxc4rj6lfImrX5L4ztpcJSw",
   "videos": [
+    {
+      "id": "Jx6gf7pdzlQ",
+      "titre": "Techno Trance | Evytho X Oyo 🇫🇷 | Studio GoЯRia Biarritz | Novembre 2026",
+      "publie": "2026-11-29T17:00:09+00:00"
+    },
     {
       "id": "2JtNSlk9SVw",
       "titre": "Techno Dj set | Selecta | Studio GoЯRia Biarritz | Novembre 2026",
@@ -37,11 +42,6 @@
       "id": "3HCOgGAtkcM",
       "titre": "Techno Trance dj set | Romance | Studio GoЯRia Biarritz | Novembre 2026",
       "publie": "2026-11-18T14:15:29+00:00"
-    },
-    {
-      "id": "Jx6gf7pdzlQ",
-      "titre": "Techno Trance | Evytho X Oyo 🇫🇷 | Studio GoЯRia Biarritz | Novembre 2026",
-      "publie": "2026-11-18T04:59:28+00:00"
     },
     {
       "id": "4ZKTZgToaUI",
