@@ -1,47 +1,6 @@
 {
-  "genere_le": "2026-11-30T19:22:44+01:00",
+  "genere_le": "2026-12-02T02:13:16+01:00",
   "events": [
-    {
-      "id": "helloasso:night-pulse-dopamine-gorria-biarritz",
-      "slug": "night-pulse-dopamine-gorria-biarritz",
-      "title": "NIGHT PULSE · DOPAMINE",
-      "title_ascii": "NIGHT PULSE · DOPAMINE",
-      "collective": "",
-      "lineup": [
-        "BOGGY",
-        "MAX GUZZI",
-        "ULYS51"
-      ],
-      "styles": [
-        "Techno",
-        "Hard Techno",
-        "Trance",
-        "Hard Bounce"
-      ],
-      "start": "2026-10-31T23:00:00+01:00",
-      "end": "2026-11-01T06:00:00+01:00",
-      "status": "scheduled",
-      "description_short": "Musiques électroniques au Studio GOЯRIA. BOGGY • MAX GUZZI • ULYS51. 23h–6h. Adhésion requise. +18 ans.",
-      "description_long": "",
-      "image": "https://cdn.helloasso.com/img/photos/evenements/cropped-image-ece047c3b9134030936f07a18bbb96ba.jpeg",
-      "ticket_url": "https://www.helloasso.com/associations/sound-makers/evenements/night-pulse-dopamine-gorria-biarritz",
-      "prices": [
-        5,
-        8,
-        10
-      ],
-      "age_min": 18,
-      "venue": {
-        "nom": "Studio GOЯRIA",
-        "rue": "14 rue des Mésanges",
-        "code_postal": "64200",
-        "ville": "Biarritz",
-        "pays": "FR",
-        "lat": 43.461686,
-        "lng": -1.539144
-      },
-      "updated_at": "2026-10-31T20:33:18.2966667+01:00"
-    },
     {
       "id": "helloasso:0711-zona-prohibida-gorria-biarritz",
       "slug": "0711-zona-prohibida-gorria-biarritz",
@@ -203,6 +162,126 @@
         "lng": -1.539144
       },
       "updated_at": "2026-11-29T00:55:44.28+01:00"
+    },
+    {
+      "id": "helloasso:liaison-collective-take-over-0512-gorria-biarritz",
+      "slug": "liaison-collective-take-over-0512-gorria-biarritz",
+      "title": "LIAISON COLLECTIVE · TAKE OVER 0512",
+      "title_ascii": "LIAISON COLLECTIVE · TAKE OVER 0512",
+      "collective": "",
+      "lineup": [
+        "EVYTHO",
+        "ILIASS",
+        "LOOV",
+        "OYO"
+      ],
+      "styles": [
+        "Techno",
+        "Trance"
+      ],
+      "start": "2026-12-05T23:00:00+01:00",
+      "end": "2026-12-06T06:00:00+01:00",
+      "status": "scheduled",
+      "description_short": "Musiques électroniques au Studio GOЯRIA. EVYTHO • ILIASS • LOOV • OYO. 23h–6h. Adhésion requise. +18 ans.",
+      "description_long": "",
+      "image": "https://cdn.helloasso.com/img/photos/evenements/cropped-image-c681d1b2fbcd470bae598f8651ec91b7.jpeg",
+      "ticket_url": "https://www.helloasso.com/associations/sound-makers/evenements/liaison-collective-take-over-0512-gorria-biarritz",
+      "prices": [
+        5,
+        8,
+        10
+      ],
+      "age_min": 18,
+      "venue": {
+        "nom": "Studio GOЯRIA",
+        "rue": "14 rue des Mésanges",
+        "code_postal": "64200",
+        "ville": "Biarritz",
+        "pays": "FR",
+        "lat": 43.461686,
+        "lng": -1.539144
+      },
+      "updated_at": "2026-12-01T15:22:11.0166667+01:00"
+    },
+    {
+      "id": "helloasso:la-pastek-freektion-gorria-biarritz",
+      "slug": "la-pastek-freektion-gorria-biarritz",
+      "title": "LA PASTEK · FREEKTION",
+      "title_ascii": "LA PASTEK · FREEKTION",
+      "collective": "",
+      "lineup": [
+        "REZNOR",
+        "6ATJAK",
+        "IMFERN",
+        "EDFICIUM",
+        "FL!P",
+        "BEATRADERS"
+      ],
+      "styles": [
+        "Hard Techno",
+        "Schranz",
+        "Indus"
+      ],
+      "start": "2026-12-11T23:00:00+01:00",
+      "end": "2026-12-13T06:00:00+01:00",
+      "status": "scheduled",
+      "description_short": "Musiques électroniques au Studio GOЯRIA. REZNOR • 6ATJAK • IMFERN • EDFICIUM • FL!P • BEATRADERS. 23h–6h. Adhésion requise. +18 ans.",
+      "description_long": "",
+      "image": "https://cdn.helloasso.com/img/photos/evenements/cropped-image-80322d6e9f954ee8b6bc1df028ffcd81.jpeg",
+      "ticket_url": "https://www.helloasso.com/associations/sound-makers/evenements/la-pastek-freektion-gorria-biarritz",
+      "prices": [
+        10
+      ],
+      "age_min": 18,
+      "venue": {
+        "nom": "Studio GOЯRIA",
+        "rue": "14 rue des Mésanges",
+        "code_postal": "64200",
+        "ville": "Biarritz",
+        "pays": "FR",
+        "lat": 43.461686,
+        "lng": -1.539144
+      },
+      "updated_at": "2026-12-01T15:43:56.64+01:00"
+    },
+    {
+      "id": "helloasso:neska-gaua-2-gorria-biarritz",
+      "slug": "neska-gaua-2-gorria-biarritz",
+      "title": "NESKA GAUA 2",
+      "title_ascii": "NESKA GAUA 2",
+      "collective": "",
+      "lineup": [
+        "SARAH THEA",
+        "CAMILLE M",
+        "RITA LDEN"
+      ],
+      "styles": [
+        "Techno",
+        "Hard Groove"
+      ],
+      "start": "2026-12-19T23:00:00+01:00",
+      "end": "2026-12-20T06:00:00+01:00",
+      "status": "scheduled",
+      "description_short": "Musiques électroniques au Studio GOЯRIA. SARAH THEA • CAMILLE M • RITA LDEN. 23h–6h. Adhésion requise. +18 ans.",
+      "description_long": "",
+      "image": "https://cdn.helloasso.com/img/photos/evenements/cropped-image-309d4246dff94246944699a56ee2d9df.jpeg",
+      "ticket_url": "https://www.helloasso.com/associations/sound-makers/evenements/neska-gaua-2-gorria-biarritz",
+      "prices": [
+        5,
+        8,
+        10
+      ],
+      "age_min": 18,
+      "venue": {
+        "nom": "Studio GOЯRIA",
+        "rue": "14 rue des Mésanges",
+        "code_postal": "64200",
+        "ville": "Biarritz",
+        "pays": "FR",
+        "lat": 43.461686,
+        "lng": -1.539144
+      },
+      "updated_at": "2026-12-01T18:50:20.2866667+01:00"
     }
   ]
 }

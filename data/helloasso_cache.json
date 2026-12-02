@@ -1,8 +1,79 @@
 {
   "_doc": "Dernière lecture de l'API HelloAsso (écrit par scripts/build.py). Ne pas modifier à la main : utiliser data/overrides.json.",
-  "lu_le": "2026-11-30T19:22:48+01:00",
+  "lu_le": "2026-12-02T02:13:21+01:00",
   "source": "API HelloAsso v5",
   "formulaires": [
+    {
+      "formSlug": "neska-gaua-2-gorria-biarritz",
+      "title": "NESKA GAUA 2 / GORRIA / BIARRITZ",
+      "startDate": "2026-12-19T23:00:00+01:00",
+      "endDate": "2026-12-20T06:00:00+01:00",
+      "state": "Public",
+      "url": "https://www.helloasso.com/associations/sound-makers/evenements/neska-gaua-2-gorria-biarritz",
+      "banner": "https://cdn.helloasso.com/img/photos/evenements/cropped-image-309d4246dff94246944699a56ee2d9df.jpeg",
+      "description": "🔈Styles : Techno / Hard Groove\n🎧 DJ's Guest : SARAH THEA • CAMILLE M • RITA LDEN\n📍 Lieu : GOЯRIA , 14 rue des Mésanges, Biarritz\n⏰ Horaire : ouverture des portes 23h ",
+      "tiers": [
+        {
+          "label": "Early",
+          "price": 500
+        },
+        {
+          "label": "Normal",
+          "price": 800
+        },
+        {
+          "label": "Late",
+          "price": 1000
+        }
+      ],
+      "updatedAt": "2026-12-01T18:50:20.2866667+01:00"
+    },
+    {
+      "formSlug": "la-pastek-freektion-gorria-biarritz",
+      "title": "LA PASTEK / FREEKTION/ GORRIA / BIARRITZ",
+      "startDate": "2026-12-11T23:00:00+01:00",
+      "endDate": "2026-12-13T06:00:00+01:00",
+      "state": "Public",
+      "url": "https://www.helloasso.com/associations/sound-makers/evenements/la-pastek-freektion-gorria-biarritz",
+      "banner": "https://cdn.helloasso.com/img/photos/evenements/cropped-image-80322d6e9f954ee8b6bc1df028ffcd81.jpeg",
+      "description": "🔈Styles : Hard Techno / Schranz / Indus\n🎧 DJ's Guest : REZNOR • 6ATJAK • IMFERN • EDFICIUM • FL!P • BEATRADERS\n📍 Lieu : GOЯRIA , 14 rue des Mésanges, Biarritz\n⏰ Horaire : ouverture des portes 23h ",
+      "tiers": [
+        {
+          "label": "VENDREDI",
+          "price": 1000
+        },
+        {
+          "label": "SAMEDI",
+          "price": 1000
+        }
+      ],
+      "updatedAt": "2026-12-01T15:43:56.64+01:00"
+    },
+    {
+      "formSlug": "liaison-collective-take-over-0512-gorria-biarritz",
+      "title": "LIAISON COLLECTIVE / TAKE OVER 0512 / GORRIA / BIARRITZ",
+      "startDate": "2026-12-05T23:00:00+01:00",
+      "endDate": "2026-12-06T06:00:00+01:00",
+      "state": "Public",
+      "url": "https://www.helloasso.com/associations/sound-makers/evenements/liaison-collective-take-over-0512-gorria-biarritz",
+      "banner": "https://cdn.helloasso.com/img/photos/evenements/cropped-image-c681d1b2fbcd470bae598f8651ec91b7.jpeg",
+      "description": "🔈Styles : Techno / Trance\n🎧 DJ's Guest : EVYTHO • ILIASS • LOOV • OYO\n📍 Lieu : GOЯRIA , 14 rue des Mésanges, Biarritz\n⏰ Horaire : ouverture des portes 23h ",
+      "tiers": [
+        {
+          "label": "Early",
+          "price": 500
+        },
+        {
+          "label": "Normal",
+          "price": 800
+        },
+        {
+          "label": "Late",
+          "price": 1000
+        }
+      ],
+      "updatedAt": "2026-12-01T15:22:11.0166667+01:00"
+    },
     {
       "formSlug": "groove-obsession-gorria-biarritz",
       "title": "GROOVE OBSESSION / GORRIA / BIARRITZ",
@@ -98,31 +169,6 @@
         }
       ],
       "updatedAt": "2026-11-08T01:09:07.49+01:00"
-    },
-    {
-      "formSlug": "night-pulse-dopamine-gorria-biarritz",
-      "title": "NIGHT PULSE / DOPAMINE / GORRIA / BIARRITZ",
-      "startDate": "2026-10-31T23:00:00+01:00",
-      "endDate": "2026-11-01T06:00:00+01:00",
-      "state": "Public",
-      "url": "https://www.helloasso.com/associations/sound-makers/evenements/night-pulse-dopamine-gorria-biarritz",
-      "banner": "https://cdn.helloasso.com/img/photos/evenements/cropped-image-ece047c3b9134030936f07a18bbb96ba.jpeg",
-      "description": "🔈 Styles : Techno / Hard Techno / Trance / Hard Bounce\n🎧 Dj's guest : BOGGY • MAX GUZZI • ULYS51\n📍 Lieu : GOЯRIA , 14 rue des Mésanges, Biarritz\n⏰ Horaire : ouverture des portes 23h ",
-      "tiers": [
-        {
-          "label": "Early",
-          "price": 500
-        },
-        {
-          "label": "Normal",
-          "price": 800
-        },
-        {
-          "label": "Late",
-          "price": 1000
-        }
-      ],
-      "updatedAt": "2026-10-31T20:33:18.2966667+01:00"
     }
   ]
 }

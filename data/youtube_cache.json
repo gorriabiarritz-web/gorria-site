@@ -1,12 +1,37 @@
 {
   "_doc": "Dernières vidéos longues de la chaîne YouTube (écrit par scripts/build.py).",
-  "lu_le": "2026-11-30T19:22:49+01:00",
+  "lu_le": "2026-12-02T02:13:22+01:00",
   "source": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFxc4rj6lfImrX5L4ztpcJSw",
   "videos": [
+    {
+      "id": "3HCOgGAtkcM",
+      "titre": "Techno Trance dj set | Romance | Studio GoЯRia Biarritz | Novembre 2026",
+      "publie": "2026-12-01T17:00:08+00:00"
+    },
     {
       "id": "Jx6gf7pdzlQ",
       "titre": "Techno Trance | Evytho X Oyo 🇫🇷 | Studio GoЯRia Biarritz | Novembre 2026",
       "publie": "2026-11-29T17:00:09+00:00"
+    },
+    {
+      "id": "zBiWaiI9AIs",
+      "titre": "Techno Hard Groove | Cyril CDJ | Studio GoЯRia Biarritz | Novembre 2026",
+      "publie": "2026-11-29T16:35:55+00:00"
+    },
+    {
+      "id": "C2h0Cq8tm8c",
+      "titre": "Hypnotique Techno | Alexi Cedano | Studio GoЯRia Biarritz | Novembre 2026",
+      "publie": "2026-11-29T14:40:24+00:00"
+    },
+    {
+      "id": "lpjoGMzkRno",
+      "titre": "Techno Minimale | Bloc09 | Studio GoЯRia Biarritz | Novembre 2026",
+      "publie": "2026-11-29T12:51:47+00:00"
+    },
+    {
+      "id": "jh2jPp85mZ4",
+      "titre": "Techno Hypnotique Minimale | Kamy | Studio GoЯRia Biarritz | Novembre 2026",
+      "publie": "2026-11-29T09:05:02+00:00"
     },
     {
       "id": "2JtNSlk9SVw",
@@ -19,64 +44,39 @@
       "publie": "2026-11-25T17:00:07+00:00"
     },
     {
+      "id": "UJfUGpbyIQk",
+      "titre": "Hard Techno | Beatraders X Ovnam | Studio GoЯRia Biarritz | Novembre 2026",
+      "publie": "2026-11-25T02:46:21+00:00"
+    },
+    {
+      "id": "OAiSIcJizUU",
+      "titre": "Hard Techno | Snow | Studio GoЯRia Biarritz | Novembre 2026",
+      "publie": "2026-11-25T00:25:21+00:00"
+    },
+    {
+      "id": "HlEKarcAKO0",
+      "titre": "Hard Techno | GZK | Studio GoЯRia Biarritz | Novembre 2026",
+      "publie": "2026-11-24T22:08:32+00:00"
+    },
+    {
+      "id": "O4zHqcmV7II",
+      "titre": "Hard Techno | Ovnam | Studio GoЯRia Biarritz | Novembre 2026",
+      "publie": "2026-11-24T19:49:46+00:00"
+    },
+    {
       "id": "yIfJtxlMkkU",
       "titre": "Bumping Trance | Angel Gato 🇫🇷 | Studio GoЯRia Biarritz | Novembre 2026",
       "publie": "2026-11-23T17:00:08+00:00"
     },
     {
+      "id": "yXO6yZPe8qQ",
+      "titre": "Hard Techno | Morfe3 | Studio GoЯRia Biarritz | Novembre 2026",
+      "publie": "2026-11-22T20:35:41+00:00"
+    },
+    {
       "id": "VAB-0flC4RU",
       "titre": "Remember Trance | Davi2 🇫🇷 | Studio GoЯRia Biarritz | Novembre 2026",
       "publie": "2026-11-21T17:00:08+00:00"
-    },
-    {
-      "id": "MX1n04zL-nQ",
-      "titre": "Remember Trance | A-Ghost 🇫🇷 | Studio GoЯRia Biarritz | Novembre 2026",
-      "publie": "2026-11-19T17:00:08+00:00"
-    },
-    {
-      "id": "ohkpsMsh3Ro",
-      "titre": "Hard Trance | Letal | Studio GoЯRia Biarritz | Novembre 2026",
-      "publie": "2026-11-18T14:23:48+00:00"
-    },
-    {
-      "id": "3HCOgGAtkcM",
-      "titre": "Techno Trance dj set | Romance | Studio GoЯRia Biarritz | Novembre 2026",
-      "publie": "2026-11-18T14:15:29+00:00"
-    },
-    {
-      "id": "4ZKTZgToaUI",
-      "titre": "Hard Techno Trance | KitX x Beatraders | Halloween Dj Set | Studio GoЯRia Biarritz | Octobre 2026",
-      "publie": "2026-11-17T17:00:07+00:00"
-    },
-    {
-      "id": "9s4wyuk9evc",
-      "titre": "Hard Techno Trance | Max Guzzi | Studio GoЯRia Biarritz | Octobre 2026",
-      "publie": "2026-11-15T17:00:06+00:00"
-    },
-    {
-      "id": "ZnsuT-aZTrw",
-      "titre": "Hard Techno Trance | Boggy | Studio GoЯRia Biarritz | Octobre 2026",
-      "publie": "2026-11-13T17:00:08+00:00"
-    },
-    {
-      "id": "n9CBFGLTEnU",
-      "titre": "Hard Techno Trance | Dopamine Crew | Studio GoЯRia Biarritz | Octobre 2026",
-      "publie": "2026-11-11T22:00:06+00:00"
-    },
-    {
-      "id": "jdYGjbLe5no",
-      "titre": "Techno | BLOC09 | 3e ANNIVERSAIRE Studio GoЯRia Biarritz | Octobre 2026",
-      "publie": "2026-11-09T17:00:08+00:00"
-    },
-    {
-      "id": "xixglVUafII",
-      "titre": "Hard Techno | GZK | 3e ANNIVERSAIRE Studio GoЯRia Biarritz | Octobre 2026",
-      "publie": "2026-11-07T17:00:10+00:00"
-    },
-    {
-      "id": "ebUxMp1IX9s",
-      "titre": "Techno Trance | Lumi | 3e ANNIVERSAIRE Studio GoЯRia Biarritz | Octobre 2026",
-      "publie": "2026-11-05T17:00:08+00:00"
     }
   ]
 }
