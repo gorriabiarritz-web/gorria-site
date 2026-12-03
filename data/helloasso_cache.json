@@ -1,6 +1,6 @@
 {
   "_doc": "Dernière lecture de l'API HelloAsso (écrit par scripts/build.py). Ne pas modifier à la main : utiliser data/overrides.json.",
-  "lu_le": "2026-12-02T02:13:21+01:00",
+  "lu_le": "2026-12-03T07:14:36+01:00",
   "source": "API HelloAsso v5",
   "formulaires": [
     {
@@ -11,7 +11,7 @@
       "state": "Public",
       "url": "https://www.helloasso.com/associations/sound-makers/evenements/neska-gaua-2-gorria-biarritz",
       "banner": "https://cdn.helloasso.com/img/photos/evenements/cropped-image-309d4246dff94246944699a56ee2d9df.jpeg",
-      "description": "🔈Styles : Techno / Hard Groove\n🎧 DJ's Guest : SARAH THEA • CAMILLE M • RITA LDEN\n📍 Lieu : GOЯRIA , 14 rue des Mésanges, Biarritz\n⏰ Horaire : ouverture des portes 23h ",
+      "description": "🔈Styles : Techno / Hard Techno / Hard Groove / Afro Trance\n🎧 DJ's Guest :  FINCOURA • RAVINTSARA • SARAH THEA\n📍 Lieu : GOЯRIA , 14 rue des Mésanges, Biarritz\n⏰ Horaire : ouverture des portes 23h ",
       "tiers": [
         {
           "label": "Early",
@@ -26,7 +26,7 @@
           "price": 1000
         }
       ],
-      "updatedAt": "2026-12-01T18:50:20.2866667+01:00"
+      "updatedAt": "2026-12-02T14:29:31.0566667+01:00"
     },
     {
       "formSlug": "la-pastek-freektion-gorria-biarritz",
@@ -36,7 +36,7 @@
       "state": "Public",
       "url": "https://www.helloasso.com/associations/sound-makers/evenements/la-pastek-freektion-gorria-biarritz",
       "banner": "https://cdn.helloasso.com/img/photos/evenements/cropped-image-80322d6e9f954ee8b6bc1df028ffcd81.jpeg",
-      "description": "🔈Styles : Hard Techno / Schranz / Indus\n🎧 DJ's Guest : REZNOR • 6ATJAK • IMFERN • EDFICIUM • FL!P • BEATRADERS\n📍 Lieu : GOЯRIA , 14 rue des Mésanges, Biarritz\n⏰ Horaire : ouverture des portes 23h ",
+      "description": "🔈Styles : Tribe / Acid / Trance / Hardcore / Frenchcore / Drum & Bass\n🎧 DJ's Guest : LA STUCK • OXYDE14 • PAB'S • PAULORAMIX • SPOUT & more\n📍 Lieu : GOЯRIA , 14 rue des Mésanges, Biarritz\n⏰ Horaire : ouverture des portes 23h ",
       "tiers": [
         {
           "label": "VENDREDI",
@@ -47,7 +47,7 @@
           "price": 1000
         }
       ],
-      "updatedAt": "2026-12-01T15:43:56.64+01:00"
+      "updatedAt": "2026-12-02T14:28:30.3833333+01:00"
     },
     {
       "formSlug": "liaison-collective-take-over-0512-gorria-biarritz",

@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-02T02:13:16+01:00",
+  "genere_le": "2026-12-03T07:14:32+01:00",
   "events": [
     {
       "id": "helloasso:0711-zona-prohibida-gorria-biarritz",
@@ -210,22 +210,24 @@
       "title_ascii": "LA PASTEK · FREEKTION",
       "collective": "",
       "lineup": [
-        "REZNOR",
-        "6ATJAK",
-        "IMFERN",
-        "EDFICIUM",
-        "FL!P",
-        "BEATRADERS"
+        "LA STUCK",
+        "OXYDE14",
+        "PAB'S",
+        "PAULORAMIX",
+        "SPOUT & more"
       ],
       "styles": [
-        "Hard Techno",
-        "Schranz",
-        "Indus"
+        "Tribe",
+        "Acid",
+        "Trance",
+        "Hardcore",
+        "Frenchcore",
+        "Drum & Bass"
       ],
       "start": "2026-12-11T23:00:00+01:00",
       "end": "2026-12-13T06:00:00+01:00",
       "status": "scheduled",
-      "description_short": "Musiques électroniques au Studio GOЯRIA. REZNOR • 6ATJAK • IMFERN • EDFICIUM • FL!P • BEATRADERS. 23h–6h. Adhésion requise. +18 ans.",
+      "description_short": "Musiques électroniques au Studio GOЯRIA. LA STUCK • OXYDE14 • PAB'S • PAULORAMIX • SPOUT & more. 23h–6h. Adhésion requise. +18 ans.",
       "description_long": "",
       "image": "https://cdn.helloasso.com/img/photos/evenements/cropped-image-80322d6e9f954ee8b6bc1df028ffcd81.jpeg",
       "ticket_url": "https://www.helloasso.com/associations/sound-makers/evenements/la-pastek-freektion-gorria-biarritz",
@@ -242,7 +244,7 @@
         "lat": 43.461686,
         "lng": -1.539144
       },
-      "updated_at": "2026-12-01T15:43:56.64+01:00"
+      "updated_at": "2026-12-02T14:28:30.3833333+01:00"
     },
     {
       "id": "helloasso:neska-gaua-2-gorria-biarritz",
@@ -251,18 +253,20 @@
       "title_ascii": "NESKA GAUA 2",
       "collective": "",
       "lineup": [
-        "SARAH THEA",
-        "CAMILLE M",
-        "RITA LDEN"
+        "FINCOURA",
+        "RAVINTSARA",
+        "SARAH THEA"
       ],
       "styles": [
         "Techno",
-        "Hard Groove"
+        "Hard Techno",
+        "Hard Groove",
+        "Afro Trance"
       ],
       "start": "2026-12-19T23:00:00+01:00",
       "end": "2026-12-20T06:00:00+01:00",
       "status": "scheduled",
-      "description_short": "Musiques électroniques au Studio GOЯRIA. SARAH THEA • CAMILLE M • RITA LDEN. 23h–6h. Adhésion requise. +18 ans.",
+      "description_short": "Musiques électroniques au Studio GOЯRIA. FINCOURA • RAVINTSARA • SARAH THEA. 23h–6h. Adhésion requise. +18 ans.",
       "description_long": "",
       "image": "https://cdn.helloasso.com/img/photos/evenements/cropped-image-309d4246dff94246944699a56ee2d9df.jpeg",
       "ticket_url": "https://www.helloasso.com/associations/sound-makers/evenements/neska-gaua-2-gorria-biarritz",
@@ -281,7 +285,7 @@
         "lat": 43.461686,
         "lng": -1.539144
       },
-      "updated_at": "2026-12-01T18:50:20.2866667+01:00"
+      "updated_at": "2026-12-02T14:29:31.0566667+01:00"
     }
   ]
 }
