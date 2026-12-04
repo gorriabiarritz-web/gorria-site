@@ -1,6 +1,6 @@
 {
   "_doc": "Dernière lecture de l'API HelloAsso (écrit par scripts/build.py). Ne pas modifier à la main : utiliser data/overrides.json.",
-  "lu_le": "2026-12-03T07:14:36+01:00",
+  "lu_le": "2026-12-04T15:19:53+01:00",
   "source": "API HelloAsso v5",
   "formulaires": [
     {
