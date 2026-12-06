@@ -1,6 +1,6 @@
 {
   "_doc": "Dernière lecture de l'API HelloAsso (écrit par scripts/build.py). Ne pas modifier à la main : utiliser data/overrides.json.",
-  "lu_le": "2026-12-05T16:13:07+01:00",
+  "lu_le": "2026-12-06T16:15:19+01:00",
   "source": "API HelloAsso v5",
   "formulaires": [
     {
@@ -72,7 +72,7 @@
           "price": 1000
         }
       ],
-      "updatedAt": "2026-12-01T15:22:11.0166667+01:00"
+      "updatedAt": "2026-12-06T02:03:58.9833333+01:00"
     },
     {
       "formSlug": "groove-obsession-gorria-biarritz",

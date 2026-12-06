@@ -1,8 +1,13 @@
 {
   "_doc": "Dernières vidéos longues de la chaîne YouTube (écrit par scripts/build.py).",
-  "lu_le": "2026-12-04T15:19:54+01:00",
+  "lu_le": "2026-12-06T16:15:19+01:00",
   "source": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFxc4rj6lfImrX5L4ztpcJSw",
   "videos": [
+    {
+      "id": "yXO6yZPe8qQ",
+      "titre": "Hard Techno | Morfe3 | Studio GoЯRia Biarritz | Novembre 2026",
+      "publie": "2026-12-05T17:00:08+00:00"
+    },
     {
       "id": "ohkpsMsh3Ro",
       "titre": "Hard Trance | Letal | Studio GoЯRia Biarritz | Novembre 2026",
@@ -72,11 +77,6 @@
       "id": "yIfJtxlMkkU",
       "titre": "Bumping Trance | Angel Gato 🇫🇷 | Studio GoЯRia Biarritz | Novembre 2026",
       "publie": "2026-11-23T17:00:08+00:00"
-    },
-    {
-      "id": "yXO6yZPe8qQ",
-      "titre": "Hard Techno | Morfe3 | Studio GoЯRia Biarritz | Novembre 2026",
-      "publie": "2026-11-22T20:35:41+00:00"
     }
   ]
 }
