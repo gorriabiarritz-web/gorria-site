@@ -1,8 +1,13 @@
 {
   "_doc": "Dernières vidéos longues de la chaîne YouTube (écrit par scripts/build.py).",
-  "lu_le": "2026-12-09T20:58:06+01:00",
+  "lu_le": "2026-12-11T23:52:43+01:00",
   "source": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFxc4rj6lfImrX5L4ztpcJSw",
   "videos": [
+    {
+      "id": "OAiSIcJizUU",
+      "titre": "Hard Techno | Snow | Studio GoЯRia Biarritz | Novembre 2026",
+      "publie": "2026-12-11T17:00:09+00:00"
+    },
     {
       "id": "HlEKarcAKO0",
       "titre": "Hard Techno | GZK | Studio GoЯRia Biarritz | Novembre 2026",
@@ -72,11 +77,6 @@
       "id": "2JtNSlk9SVw",
       "titre": "Techno Dj set | Selecta | Studio GoЯRia Biarritz | Novembre 2026",
       "publie": "2026-11-27T17:00:09+00:00"
-    },
-    {
-      "id": "g7fepDfInwI",
-      "titre": "Remember Bumping | Dj DBC x Sound Makers | Studio GoЯRia Biarritz | Novembre 2026",
-      "publie": "2026-11-25T17:00:07+00:00"
     }
   ]
 }
