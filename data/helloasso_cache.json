@@ -1,6 +1,6 @@
 {
   "_doc": "Dernière lecture de l'API HelloAsso (écrit par scripts/build.py). Ne pas modifier à la main : utiliser data/overrides.json.",
-  "lu_le": "2026-12-11T23:52:42+01:00",
+  "lu_le": "2026-12-12T22:33:53+01:00",
   "source": "API HelloAsso v5",
   "formulaires": [
     {
@@ -39,15 +39,11 @@
       "description": "🔈Styles : Tribe / Acid / Trance / Hardcore / Frenchcore / Drum & Bass\n🎧 DJ's Guest : LA STUCK • OXYDE14 • PAB'S • PAULORAMIX • SPOUT & more\n📍 Lieu : GOЯRIA , 14 rue des Mésanges, Biarritz\n⏰ Horaire : ouverture des portes 23h ",
       "tiers": [
         {
-          "label": "VENDREDI",
-          "price": 1000
-        },
-        {
           "label": "SAMEDI",
           "price": 1000
         }
       ],
-      "updatedAt": "2026-12-02T14:28:30.3833333+01:00"
+      "updatedAt": "2026-12-12T13:21:21.4466667+01:00"
     },
     {
       "formSlug": "liaison-collective-take-over-0512-gorria-biarritz",
