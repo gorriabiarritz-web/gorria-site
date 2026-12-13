@@ -1,8 +1,13 @@
 {
   "_doc": "Dernières vidéos longues de la chaîne YouTube (écrit par scripts/build.py).",
-  "lu_le": "2026-12-11T23:52:43+01:00",
+  "lu_le": "2026-12-13T21:54:43+01:00",
   "source": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFxc4rj6lfImrX5L4ztpcJSw",
   "videos": [
+    {
+      "id": "UJfUGpbyIQk",
+      "titre": "Hard Techno | Beatraders X Ovnam | Studio GoЯRia Biarritz | Novembre 2026",
+      "publie": "2026-12-13T17:00:06+00:00"
+    },
     {
       "id": "OAiSIcJizUU",
       "titre": "Hard Techno | Snow | Studio GoЯRia Biarritz | Novembre 2026",
@@ -72,11 +77,6 @@
       "id": "jh2jPp85mZ4",
       "titre": "Techno Hypnotique Minimale | Kamy | Studio GoЯRia Biarritz | Novembre 2026",
       "publie": "2026-11-29T09:05:02+00:00"
-    },
-    {
-      "id": "2JtNSlk9SVw",
-      "titre": "Techno Dj set | Selecta | Studio GoЯRia Biarritz | Novembre 2026",
-      "publie": "2026-11-27T17:00:09+00:00"
     }
   ]
 }
