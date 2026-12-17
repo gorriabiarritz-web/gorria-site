@@ -1,8 +1,33 @@
 {
   "_doc": "Dernière lecture de l'API HelloAsso (écrit par scripts/build.py). Ne pas modifier à la main : utiliser data/overrides.json.",
-  "lu_le": "2026-12-16T17:41:56+01:00",
+  "lu_le": "2026-12-17T13:22:53+01:00",
   "source": "API HelloAsso v5",
   "formulaires": [
+    {
+      "formSlug": "zona-prohibida-2027-gorria-biarritz",
+      "title": "ZONA PROHIBIDA / GORRIA / BIARRITZ",
+      "startDate": "2027-01-16T23:00:00+01:00",
+      "endDate": "2027-01-17T06:00:00+01:00",
+      "state": "Public",
+      "url": "https://www.helloasso.com/associations/sound-makers/evenements/zona-prohibida-2027-gorria-biarritz",
+      "banner": "https://cdn.helloasso.com/img/photos/evenements/cropped-image-48ff1f1cdd674374920de5b782f9e514.jpeg",
+      "description": "🔈 Styles : Remember / Trance\n🎧 Dj's guest : A-GHOST • DAVI2 • DJ MARI • FEL-X DEEJAY • MANZATEK • SOUND MAKERS\n📍 Lieu : GOЯRIA , 14 rue des Mésanges, Biarritz\n⏰ Horaires : ouverture des portes 23h",
+      "tiers": [
+        {
+          "label": "Early",
+          "price": 500
+        },
+        {
+          "label": "Normal",
+          "price": 800
+        },
+        {
+          "label": "Late",
+          "price": 1000
+        }
+      ],
+      "updatedAt": "2026-12-17T12:45:18.0833333+01:00"
+    },
     {
       "formSlug": "neska-gaua-2-gorria-biarritz",
       "title": "NESKA GAUA 2 / GORRIA / BIARRITZ",

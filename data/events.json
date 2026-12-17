@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-16T17:41:50+01:00",
+  "genere_le": "2026-12-17T13:22:49+01:00",
   "events": [
     {
       "id": "helloasso:epiknes-2111-gorria-biarritz",
@@ -205,6 +205,48 @@
         "lng": -1.539144
       },
       "updated_at": "2026-12-02T14:29:31.0566667+01:00"
+    },
+    {
+      "id": "helloasso:zona-prohibida-2027-gorria-biarritz",
+      "slug": "zona-prohibida-2027-gorria-biarritz",
+      "title": "ZONA PROHIBIDA",
+      "title_ascii": "ZONA PROHIBIDA",
+      "collective": "",
+      "lineup": [
+        "A-GHOST",
+        "DAVI2",
+        "DJ MARI",
+        "FEL-X DEEJAY",
+        "MANZATEK",
+        "SOUND MAKERS"
+      ],
+      "styles": [
+        "Remember",
+        "Trance"
+      ],
+      "start": "2027-01-16T23:00:00+01:00",
+      "end": "2027-01-17T06:00:00+01:00",
+      "status": "scheduled",
+      "description_short": "Musiques électroniques au Studio GOЯRIA. A-GHOST • DAVI2 • DJ MARI • FEL-X DEEJAY • MANZATEK • SOUND MAKERS. 23h–6h. Adhésion requise. +18 ans.",
+      "description_long": "",
+      "image": "https://cdn.helloasso.com/img/photos/evenements/cropped-image-48ff1f1cdd674374920de5b782f9e514.jpeg",
+      "ticket_url": "https://www.helloasso.com/associations/sound-makers/evenements/zona-prohibida-2027-gorria-biarritz",
+      "prices": [
+        5,
+        8,
+        10
+      ],
+      "age_min": 18,
+      "venue": {
+        "nom": "Studio GOЯRIA",
+        "rue": "14 rue des Mésanges",
+        "code_postal": "64200",
+        "ville": "Biarritz",
+        "pays": "FR",
+        "lat": 43.461686,
+        "lng": -1.539144
+      },
+      "updated_at": "2026-12-17T12:45:18.0833333+01:00"
     }
   ]
 }
