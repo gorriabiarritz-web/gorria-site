@@ -1,8 +1,13 @@
 {
   "_doc": "Dernières vidéos longues de la chaîne YouTube (écrit par scripts/build.py).",
-  "lu_le": "2026-12-16T02:54:29+01:00",
+  "lu_le": "2026-12-18T12:58:52+01:00",
   "source": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFxc4rj6lfImrX5L4ztpcJSw",
   "videos": [
+    {
+      "id": "lpjoGMzkRno",
+      "titre": "Techno Minimale | Bloc09 | Studio GoЯRia Biarritz | Novembre 2026",
+      "publie": "2026-12-17T17:00:08+00:00"
+    },
     {
       "id": "jh2jPp85mZ4",
       "titre": "Techno Hypnotique Minimale | Kamy | Studio GoЯRia Biarritz | Novembre 2026",
@@ -72,11 +77,6 @@
       "id": "C2h0Cq8tm8c",
       "titre": "Hypnotique Techno | Alexi Cedano | Studio GoЯRia Biarritz | Novembre 2026",
       "publie": "2026-11-29T14:40:24+00:00"
-    },
-    {
-      "id": "lpjoGMzkRno",
-      "titre": "Techno Minimale | Bloc09 | Studio GoЯRia Biarritz | Novembre 2026",
-      "publie": "2026-11-29T12:51:47+00:00"
     }
   ]
 }
