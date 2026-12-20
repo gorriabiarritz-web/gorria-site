@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-19T12:29:15+01:00",
+  "genere_le": "2026-12-20T12:38:35+01:00",
   "events": [
     {
       "id": "helloasso:epiknes-2111-gorria-biarritz",
@@ -204,7 +204,7 @@
         "lat": 43.461686,
         "lng": -1.539144
       },
-      "updated_at": "2026-12-02T14:29:31.0566667+01:00"
+      "updated_at": "2026-12-20T01:39:44.9133333+01:00"
     },
     {
       "id": "helloasso:zona-prohibida-2027-gorria-biarritz",
