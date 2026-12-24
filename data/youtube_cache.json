@@ -1,8 +1,13 @@
 {
   "_doc": "Dernières vidéos longues de la chaîne YouTube (écrit par scripts/build.py).",
-  "lu_le": "2026-12-22T14:29:23+01:00",
+  "lu_le": "2026-12-24T14:14:35+01:00",
   "source": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFxc4rj6lfImrX5L4ztpcJSw",
   "videos": [
+    {
+      "id": "DSjX4cNiC0o",
+      "titre": "Techno Trance | Iliass | Studio GoЯRia Biarritz | Décembre 2026",
+      "publie": "2026-12-23T17:00:08+00:00"
+    },
     {
       "id": "zBiWaiI9AIs",
       "titre": "Techno Hard Groove | Cyril CDJ | Studio GoЯRia Biarritz | Novembre 2026",
@@ -52,11 +57,6 @@
       "id": "ociAodDfkn4",
       "titre": "Techno Trance | Loov | Studio GoЯRia Biarritz | Décembre 2026",
       "publie": "2026-12-06T11:20:47+00:00"
-    },
-    {
-      "id": "DSjX4cNiC0o",
-      "titre": "Techno Trance | Iliass | Studio GoЯRia Biarritz | Décembre 2026",
-      "publie": "2026-12-06T08:56:24+00:00"
     },
     {
       "id": "yXO6yZPe8qQ",
