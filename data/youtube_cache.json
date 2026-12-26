@@ -1,8 +1,13 @@
 {
   "_doc": "Dernières vidéos longues de la chaîne YouTube (écrit par scripts/build.py).",
-  "lu_le": "2026-12-24T14:14:35+01:00",
+  "lu_le": "2026-12-26T13:26:32+01:00",
   "source": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFxc4rj6lfImrX5L4ztpcJSw",
   "videos": [
+    {
+      "id": "ociAodDfkn4",
+      "titre": "Techno Trance | Loov | Studio GoЯRia Biarritz | Décembre 2026",
+      "publie": "2026-12-25T17:00:11+00:00"
+    },
     {
       "id": "DSjX4cNiC0o",
       "titre": "Techno Trance | Iliass | Studio GoЯRia Biarritz | Décembre 2026",
@@ -52,11 +57,6 @@
       "id": "sF9NRclvUTA",
       "titre": "Techno Trance | Evytho| Studio GoЯRia Biarritz | Décembre 2026",
       "publie": "2026-12-07T16:45:12+00:00"
-    },
-    {
-      "id": "ociAodDfkn4",
-      "titre": "Techno Trance | Loov | Studio GoЯRia Biarritz | Décembre 2026",
-      "publie": "2026-12-06T11:20:47+00:00"
     },
     {
       "id": "yXO6yZPe8qQ",
