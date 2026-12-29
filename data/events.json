@@ -1,47 +1,6 @@
 {
-  "genere_le": "2026-12-28T16:35:59+01:00",
+  "genere_le": "2026-12-29T15:33:10+01:00",
   "events": [
-    {
-      "id": "helloasso:groove-obsession-gorria-biarritz",
-      "slug": "groove-obsession-gorria-biarritz",
-      "title": "GROOVE OBSESSION",
-      "title_ascii": "GROOVE OBSESSION",
-      "collective": "",
-      "lineup": [
-        "KAMY",
-        "GLENN",
-        "CYRIL CDJ",
-        "BLOC09",
-        "ALEXI CEDANO"
-      ],
-      "styles": [
-        "Techno Hypnotique",
-        "Minimale",
-        "Hardgroove"
-      ],
-      "start": "2026-11-28T23:00:00+01:00",
-      "end": "2026-11-29T06:00:00+01:00",
-      "status": "scheduled",
-      "description_short": "Musiques électroniques au Studio GOЯRIA. KAMY • GLENN • CYRIL CDJ • BLOC09 • ALEXI CEDANO. 23h–6h. Adhésion requise. +18 ans.",
-      "description_long": "",
-      "image": "https://cdn.helloasso.com/img/photos/evenements/cropped-image-6722d6f55d8e47d5a9c42193c6f29b72.jpeg",
-      "ticket_url": "https://www.helloasso.com/associations/sound-makers/evenements/groove-obsession-gorria-biarritz",
-      "prices": [
-        8,
-        10
-      ],
-      "age_min": 18,
-      "venue": {
-        "nom": "Studio GOЯRIA",
-        "rue": "14 rue des Mésanges",
-        "code_postal": "64200",
-        "ville": "Biarritz",
-        "pays": "FR",
-        "lat": 43.461686,
-        "lng": -1.539144
-      },
-      "updated_at": "2026-11-29T00:55:44.28+01:00"
-    },
     {
       "id": "helloasso:liaison-collective-take-over-0512-gorria-biarritz",
       "slug": "liaison-collective-take-over-0512-gorria-biarritz",
