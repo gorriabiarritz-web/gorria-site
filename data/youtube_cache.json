@@ -1,8 +1,13 @@
 {
   "_doc": "Dernières vidéos longues de la chaîne YouTube (écrit par scripts/build.py).",
-  "lu_le": "2026-12-28T16:36:03+01:00",
+  "lu_le": "2026-12-30T14:40:31+01:00",
   "source": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFxc4rj6lfImrX5L4ztpcJSw",
   "videos": [
+    {
+      "id": "YJWXUzrSIYo",
+      "titre": "Hard Trance | Green Junior 🇫🇷 | Studio GoЯRia Biarritz | Décembre 2026",
+      "publie": "2026-12-29T17:00:08+00:00"
+    },
     {
       "id": "sF9NRclvUTA",
       "titre": "Techno Trance | Evytho| Studio GoЯRia Biarritz | Décembre 2026",
@@ -37,11 +42,6 @@
       "id": "SoVqOmBEaWU",
       "titre": "Tribe Acid | La Stuck 🇫🇷 | Studio GoЯRia Biarritz | Décembre 2026",
       "publie": "2026-12-18T01:09:37+00:00"
-    },
-    {
-      "id": "YJWXUzrSIYo",
-      "titre": "Hard Trance | Green Junior 🇫🇷 | Studio GoЯRia Biarritz | Décembre 2026",
-      "publie": "2026-12-17T23:58:37+00:00"
     },
     {
       "id": "lpjoGMzkRno",
